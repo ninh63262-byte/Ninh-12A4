@@ -802,6 +802,7 @@ footer p {
             </span>
 
         </div>
+        </div>
 </section>
 <section id="future" class="reveal">
 
@@ -845,9 +846,6 @@ footer p {
     </div>
 
 </section>
-
-
-
 <section id="contact" class="reveal">
 
     <div class="contact-box">
@@ -891,9 +889,6 @@ footer p {
     </div>
 
 </section>
-
-
-
 <footer>
 
     <div class="logo">NINH<span>.DEV</span></div>
