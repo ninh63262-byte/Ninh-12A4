@@ -802,9 +802,6 @@ footer p {
             </span>
 
         </div>
-
-    </div>
-
 </section>
 <section id="future" class="reveal">
 
